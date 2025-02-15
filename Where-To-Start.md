@@ -105,6 +105,13 @@ Unity can be compared to Godot at times. So this can also be used as a starting 
   - Heavier on system requirements.  
 - **Learn more:** [Unreal Engine Official Site](https://www.unrealengine.com/)  
 
+### 🔹 **Other Game Engines**  
+If you're looking for something different, here are a few other engines worth checking out:  
+- **GameMaker Studio** – Great for 2D games with drag-and-drop programming.  
+- **RPG Maker** – Best for creating RPGs without coding.  
+- **Construct** – A beginner-friendly, browser-based game engine.  
+
+Whichever engine you choose, the most important thing is to **start building!**
 
 ## Learning the Basics of Programming
 
