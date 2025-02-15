@@ -10,7 +10,7 @@ We're actively adding more content, so check back often for updates. Contributio
 
 ## ❓ Where to start?
 How do you even make games?  
-Check out [this](https://github.com/Xndr2/GameDevWiki/wiki/) article.
+Check out [this](https://github.com/Xndr2/GameDevWiki/wiki/Where-To-Start) article.
 This will help you explain  
 - what game development is
 - the different parts of game development
